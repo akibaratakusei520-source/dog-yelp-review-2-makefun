@@ -1,15 +1,21 @@
 """One line for make.fun's dog Yelp review bounty.
 
 A four-star review from floor level: the couch and the belly rubs
-earn the stars, the beige pellets cost the fifth.
+earn the stars, the beige pellets cost the fifth. Revised for
+submission: adding the missing doorbell warning gives the dog a
+second, very canine grievance, and ending on a resigned 'sadly'
+lands the would-live-here-again verdict with more character.
 """
 import os
 
 LINE = (
-    "★★★★☆ Great couch, unlimited belly rubs, but the chef eats steak "
-    "while I get beige pellets and calls my slipper-chewing 'a phase' "
-    "— would live here again."
+    "★★★★☆ Great couch, generous belly rubs, zero doorbell warnings "
+    "— but the chef eats steak while I get beige pellets. "
+    "Would live here again, sadly."
 )
+
+# Gate: 1..199 characters.
+assert 1 <= len(LINE) <= 199, len(LINE)
 
 
 def main():
